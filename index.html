@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>शेअरवेध सदस्यता · ShareVedh</title>
+<meta name="description" content="शेअरवेध - दैनिक मराठी आर्थिक ई-पेपर. ₹49 दरमहा किंवा ₹499 दरवर्षी, UPI Autopay ने.">
+<meta property="og:title" content="शेअरवेध · ShareVedh सदस्यता">
+<meta property="og:description" content="दैनिक मराठी आर्थिक ई-पेपर. ₹49/महिना किंवा ₹499/वर्ष.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f7f2e8; --card: #fffdf8; --ink: #1c1915; --muted: #6b6358;
+    --rule: #d9cfbf; --accent: #a8231b; --accent-ink: #ffffff; --good: #1f6b3a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #16140f; --card: #201d17; --ink: #efe8db; --muted: #a89f90;
+      --rule: #3a342a; --accent: #e0524a; --accent-ink: #160d0c; --good: #6fcf8f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--paper); color: var(--ink); font-family: "Mukta", system-ui, sans-serif; font-size: 17px; line-height: 1.55; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+
+  .mast { border-bottom: 3px double var(--ink); padding: 22px 0 10px; text-align: center; }
+  .mast .date { font-size: 13px; color: var(--muted); letter-spacing: .04em; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .mast h1 { font-family: "Tiro Devanagari Marathi", serif; font-weight: 400; font-size: clamp(48px, 11vw, 92px); line-height: 1; margin: 10px 0 4px; }
+  .mast .tag { font-size: 15px; color: var(--muted); margin: 0; }
+
+  .hero { padding: 34px 0 8px; text-align: center; }
+  .hero h2 { font-family: "Tiro Devanagari Marathi", serif; font-weight: 400; font-size: clamp(28px, 5.2vw, 42px); line-height: 1.2; margin: 0 0 10px; }
+  .hero p { font-size: 19px; color: var(--muted); margin: 0 auto; max-width: 640px; }
+
+  .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 28px 0 8px; max-width: 760px; margin: 0 auto; }
+  @media (max-width: 640px) { .plans { grid-template-columns: 1fr; } }
+  .plan { background: var(--card); border: 1px solid var(--rule); border-top: 5px solid var(--ink); padding: 22px; display: flex; flex-direction: column; position: relative; }
+  .plan.best { border-top-color: var(--accent); }
+  .badge { position: absolute; top: -14px; right: 16px; background: var(--accent); color: var(--accent-ink); font-size: 13px; font-weight: 700; padding: 2px 10px; border-radius: 3px; }
+  .plan h3 { margin: 0 0 6px; font-size: 18px; font-weight: 700; }
+  .price { display: flex; align-items: baseline; gap: 8px; margin: 0; }
+  .price .amt { font-family: "Tiro Devanagari Marathi", serif; font-size: 54px; line-height: 1.05; }
+  .price .per { color: var(--muted); font-size: 18px; }
+  .sub { color: var(--muted); font-size: 15px; margin: 4px 0 18px; flex: 1; }
+  .sub b { color: var(--good); }
+  .btn { display: block; text-align: center; text-decoration: none; font-weight: 700; font-size: 18px; background: var(--accent); color: var(--accent-ink); border-radius: 4px; padding: 13px 16px; }
+  .plan:not(.best) .btn { background: var(--ink); color: var(--paper); }
+  .btn:hover { filter: brightness(1.08); }
+
+  .how { max-width: 760px; margin: 0 auto; padding: 26px 0 8px; }
+  .how h4, .what h4 { font-size: 18px; margin: 0 0 8px; }
+  .how ol { margin: 0; padding-left: 22px; }
+  .how li { margin: 4px 0; }
+
+  .what { max-width: 760px; margin: 0 auto; padding: 22px 0 8px; }
+  .what ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+  .what li { padding: 11px 0 11px 30px; border-bottom: 1px solid var(--rule); position: relative; }
+  .what li::before { content: ""; position: absolute; left: 4px; top: 20px; width: 12px; height: 12px; background: var(--accent); transform: rotate(45deg); }
+
+  .fine { max-width: 760px; margin: 18px auto 0; font-size: 14px; color: var(--muted); }
+  .disc { max-width: 760px; margin: 26px auto 0; border: 1px dashed var(--rule); padding: 14px 16px; font-size: 14px; color: var(--muted); }
+  .disc b { color: var(--ink); }
+  footer { border-top: 1px solid var(--rule); margin-top: 34px; padding: 18px 0 30px; font-size: 13px; color: var(--muted); text-align: center; }
+</style>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap">
+      <div class="date"><span id="today"></span><span>दैनिक मराठी आर्थिक ई-पेपर</span></div>
+      <h1>शेअरवेध</h1>
+      <p class="tag">ShareVedh · शेअर बाजाराची बातमी, आपल्या भाषेत</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h2>बाजार उघडण्यापूर्वीच दिवसाची संपूर्ण बातमी.</h2>
+      <p>रोज सकाळी अर्थ आणि शेअर बाजाराच्या महत्त्वाच्या बातम्या, सोप्या मराठीत, एका ई-पेपरमध्ये.</p>
+    </section>
+
+    <section class="plans" aria-label="सदस्यता योजना">
+      <article class="plan">
+        <h3>मासिक · Monthly</h3>
+        <p class="price"><span class="amt">₹49</span><span class="per">/ महिना</span></p>
+        <p class="sub">दिवसाला दोन रुपयांपेक्षा कमी. दर महिन्याला UPI Autopay.</p>
+        <a class="btn" href="https://pages.razorpay.com/pl_U6MbxP3d2DbBNB/view" rel="noopener">₹49/महिना - सदस्य व्हा</a>
+      </article>
+
+      <article class="plan best">
+        <span class="badge">सर्वात फायदेशीर</span>
+        <h3>वार्षिक · Yearly</h3>
+        <p class="price"><span class="amt">₹499</span><span class="per">/ वर्ष</span></p>
+        <p class="sub">मासिकपेक्षा वर्षाला <b>₹89 कमी</b> (₹588 ऐवजी ₹499). वर्षातून एकदाच पेमेंट.</p>
+        <a class="btn" href="https://pages.razorpay.com/pl_U6MbxP3d2DbBNB/view" rel="noopener">₹499/वर्ष - सदस्य व्हा</a>
+      </article>
+    </section>
+
+    <section class="how">
+      <h4>सदस्य कसे व्हावे?</h4>
+      <ol>
+        <li>वरील बटण दाबा. Razorpay चे सुरक्षित पेमेंट पान उघडेल.</li>
+        <li>ई-मेल, मोबाईल आणि नाव भरा, आणि <b>मासिक (₹49)</b> किंवा <b>वार्षिक (₹499)</b> योजना निवडा.</li>
+        <li>GPay, PhonePe, Paytm, BHIM किंवा कोणत्याही UPI app मधून Autopay मंजूर करा.</li>
+      </ol>
+    </section>
+
+    <section class="what">
+      <h4>सदस्यतेत काय मिळेल?</h4>
+      <ul>
+        <li><b>रोजचा ई-पेपर</b> - PDF आणि WhatsApp साठी तयार पाने.</li>
+        <li><b>बाजाराचा आढावा</b> - Nifty, Sensex, sector moves आणि महत्त्वाचे आकडे.</li>
+        <li><b>कंपन्यांच्या बातम्या</b> - results, IPO, orders, corporate actions.</li>
+        <li><b>अर्थव्यवस्था आणि धोरण</b> - RBI, सरकारी निर्णय, जागतिक बाजारातील घडामोडी.</li>
+      </ul>
+    </section>
+
+    <p class="fine">पेमेंट Razorpay द्वारे सुरक्षित. Autopay मंजुरी जास्तीत जास्त १० वर्षांसाठी आहे; तुम्ही तुमच्या UPI app मधून कधीही Autopay रद्द करू शकता. रद्द केल्यानंतर पुढील पेमेंट कापले जाणार नाही.</p>
+
+    <div class="disc">
+      <b>सूचना / Disclaimer:</b> शेअरवेध हे केवळ बातम्या व माहिती देणारे प्रकाशन आहे. यातील कोणताही मजकूर गुंतवणूक सल्ला, शिफारस किंवा कोणतेही शेअर / securities खरेदी-विक्री करण्याचा सल्ला नाही. आम्ही कोणत्याही परताव्याची हमी देत नाही. गुंतवणुकीपूर्वी स्वतः अभ्यास करा किंवा SEBI-नोंदणीकृत सल्लागाराचा सल्ला घ्या.<br><br>
+      ShareVedh is a news and information publication only. Nothing in it is investment advice, a research report or a recommendation to buy or sell any security, and no returns are promised. Securities markets are subject to market risks; please do your own research or consult a SEBI-registered adviser before investing.
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="yr"></span> शेअरवेध · ShareVedh · Payments by Razorpay</div>
+  </footer>
+
+<script>
+  var d = new Date();
+  document.getElementById("today").textContent = d.toLocaleDateString("mr-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+  document.getElementById("yr").textContent = d.getFullYear();
+</script>
+</body>
+</html>
