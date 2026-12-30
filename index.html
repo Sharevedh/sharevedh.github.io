@@ -132,7 +132,7 @@
 <script>
   var d = new Date();
   document.getElementById("today").textContent = d.toLocaleDateString("mr-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-  document.getElementById("yr").textContent = d.getFullYear();
+  document.getElementById("yr").textContent = Math.max(2027, d.getFullYear());
 </script>
 </body>
 </html>
